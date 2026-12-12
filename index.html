@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transportistas | PETROPERÚ Conecta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-in">
+      <a href="index.html" class="logo"><span class="logo-icono">P</span>PETROPERÚ Conecta</a>
+      <nav class="menu">
+      <a href="index.html" class="activo">Transportistas</a>
+      <a href="empresas.html">Empresas</a>
+      <a href="conductores.html">Conductores</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Precios y stock en tu ruta</h1>
+    <p class="sub">Mira rápido dónde cargar combustible.</p>
+
+    <section class="tarjeta ia">
+      <span class="etiqueta-ia">IA</span>
+      <h2>Asistente de voz</h2>
+      <p class="sub" style="margin-bottom: 16px;">Pregunta sin escribir, por ejemplo dónde hay diésel barato en mi ruta.</p>
+      <div class="acciones">
+        <button class="boton grande" id="btn-voz">Hablar</button>
+        <button class="boton boton-sec grande" id="btn-apagar-voz">Apagar voz</button>
+      </div>
+      <div class="respuesta oculto" id="respuesta-voz">
+        <p id="texto-voz"></p>
+        <div class="acciones">
+          <button class="boton" id="btn-voz-ok">Ir a esta estación</button>
+          <button class="boton boton-sec" id="btn-voz-manual">Buscar yo mismo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tarjeta">
+      <div class="buscador">
+        <div>
+          <label for="ruta">Mi ruta</label>
+          <select id="ruta">
+            <option value="norte">Lima a Trujillo</option>
+            <option value="sur">Lima a Arequipa</option>
+            <option value="centro">Lima a Huancayo</option>
+          </select>
+        </div>
+        <div>
+          <label for="producto">Combustible</label>
+          <select id="producto">
+            <option value="diesel">Diésel B5</option>
+            <option value="g90">Gasohol 90</option>
+            <option value="g95">Gasohol 95</option>
+          </select>
+        </div>
+        <button class="boton" id="btn-buscar">Buscar</button>
+      </div>
+    </section>
+
+    <p class="aviso-fuente">Fuente oficial PETROPERÚ. Actualizado hoy 8:00 a. m.</p>
+    <section class="estaciones" id="estaciones"></section>
+
+    <section class="tarjeta" style="margin-top: 24px;">
+      <h2>Alerta de precio</h2>
+      <p class="sub" style="margin-bottom: 16px;">Te avisamos cuando baje el precio o falte stock en tu ruta.</p>
+      <button class="boton grande" id="btn-alerta">Activar alerta</button>
+      <p class="exito-txt oculto" id="msg-alerta">Alerta activada para tu ruta.</p>
+    </section>
+  </main>
+  <footer class="pie">PETROPERÚ Conecta 2026</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

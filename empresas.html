@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empresas | PETROPERÚ Conecta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-in">
+      <a href="index.html" class="logo"><span class="logo-icono">P</span>PETROPERÚ Conecta</a>
+      <nav class="menu">
+      <a href="index.html">Transportistas</a>
+      <a href="empresas.html" class="activo">Empresas</a>
+      <a href="conductores.html">Conductores</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Cotiza y solicita combustible</h1>
+    <p class="sub">Conoce el costo total antes de pedir.</p>
+
+    <section class="tarjeta ia" id="sugerencia">
+      <span class="etiqueta-ia">IA</span>
+      <h2>Sugerencia para tu próximo pedido</h2>
+      <p class="sub" style="margin-bottom: 16px;">Según tus últimos 3 pedidos, necesitarás 2,000 galones de Diésel B5 en 5 días. Tú decides.</p>
+      <div class="acciones">
+        <button class="boton" id="btn-usar">Usar sugerencia</button>
+        <button class="boton boton-sec" id="btn-descartar">Descartar</button>
+      </div>
+    </section>
+
+    <div class="mitad">
+      <form class="tarjeta" id="form-cotizar" novalidate>
+        <h2>Datos del pedido</h2>
+        <div class="campos">
+          <div>
+            <label for="combustible">Combustible</label>
+            <select id="combustible">
+              <option value="Diésel B5">Diésel B5</option>
+              <option value="Gasohol 90">Gasohol 90</option>
+              <option value="Gasohol 95">Gasohol 95</option>
+            </select>
+          </div>
+          <div>
+            <label for="volumen">Galones</label>
+            <input type="number" id="volumen" min="500" placeholder="Mínimo 500">
+            <span class="error" id="error-volumen"></span>
+          </div>
+        </div>
+        <div class="costo">
+          <p><span>Combustible</span><span id="costo-comb">S/ 0.00</span></p>
+          <p><span>Flete</span><span id="costo-flete">S/ 0.00</span></p>
+          <p><span>Entrega</span><span>48 horas</span></p>
+          <p class="total"><span>Total</span><span id="costo-total">S/ 0.00</span></p>
+        </div>
+        <button type="submit" class="boton" id="btn-enviar" style="margin-top: 16px;">Enviar solicitud</button>
+        <p class="exito-txt oculto" id="msg-enviado">Solicitud PC-1048 registrada. Estado pendiente de aprobación.</p>
+      </form>
+
+      <section class="tarjeta">
+        <h2>Ten listo antes de empezar</h2>
+        <ul class="lista-doc">
+          <li>RUC de la empresa</li>
+          <li>Registro de Hidrocarburos vigente</li>
+          <li>Dirección y fecha de entrega</li>
+        </ul>
+        <p class="privacidad" style="margin: 16px 0 0;">Tus datos se usan solo para este pedido y se guardan protegidos.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="pie">PETROPERÚ Conecta 2026</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

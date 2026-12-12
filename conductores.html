@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conductores | PETROPERÚ Conecta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-in">
+      <a href="index.html" class="logo"><span class="logo-icono">P</span>PETROPERÚ Conecta</a>
+      <nav class="menu">
+      <a href="index.html">Transportistas</a>
+      <a href="empresas.html">Empresas</a>
+      <a href="conductores.html" class="activo">Conductores</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>¿Qué combustible uso?</h1>
+    <p class="sub">Te lo explicamos con palabras simples.</p>
+
+    <section class="tarjeta ia">
+      <span class="etiqueta-ia">IA</span>
+      <h2>Recomendador de combustible</h2>
+      <div class="buscador">
+        <div>
+          <label for="marca">Marca</label>
+          <select id="marca">
+            <option value="Toyota">Toyota</option>
+            <option value="Kia">Kia</option>
+            <option value="Hyundai">Hyundai</option>
+          </select>
+        </div>
+        <div>
+          <label for="modelo">Tipo de vehículo</label>
+          <select id="modelo">
+            <option value="auto">Auto</option>
+            <option value="camioneta">Camioneta diésel</option>
+            <option value="moto">Moto</option>
+          </select>
+        </div>
+        <button class="boton" id="btn-recomendar">Recomendar</button>
+      </div>
+      <div class="respuesta oculto" id="respuesta-ia">
+        <p id="texto-ia"></p>
+        <p class="aviso-fuente" style="margin-bottom: 12px;">Fuente manual del fabricante.</p>
+        <div class="acciones">
+          <button class="boton boton-sec" id="btn-otra">Ver otra opción</button>
+          <button class="boton boton-sec" id="btn-asesor">Hablar con un asesor</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="guia" style="margin-bottom: 24px;">
+      <div><strong>Diésel B5</strong>Para camiones, buses y camionetas diésel.</div>
+      <div><strong>Gasohol 90</strong>Para la mayoría de autos y motos.</div>
+      <div><strong>Gasohol 95</strong>Para autos que piden más octanaje.</div>
+    </section>
+
+    <div class="mitad">
+      <section class="tarjeta">
+        <h2>Cuida el ambiente</h2>
+        <p>Infla bien tus llantas y evita acelerar fuerte. Así gastas menos combustible.</p>
+      </section>
+      <section class="tarjeta">
+        <h2>Seguridad</h2>
+        <p>Apaga el motor y el celular al cargar. Guarda el combustible lejos del fuego.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="pie">PETROPERÚ Conecta 2026</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
